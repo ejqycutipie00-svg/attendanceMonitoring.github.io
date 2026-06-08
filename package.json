@@ -1,0 +1,7 @@
+{
+  "name": "attendance-web",
+  "scripts": {
+    "install": "./install-flutter.sh",
+    "vercel-build": "./build-flutter.sh"
+  }
+}
